@@ -1,0 +1,5 @@
+This package includes the Universal Code Criticality Protocol (UCCP), which is a public standard.
+
+The code checker implementation is provided as-is for use with Qwen models via Ollama.
+
+[TAURUSINDUSTRIESONLINE.com]
